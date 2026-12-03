@@ -26,13 +26,14 @@
 
 
 <style>
-  body{
-    background-image: url("{{ base_path }}/images/bacterial-community.png");
-    background-size: auto; /* Optional: Adjusts the background image size to cover the entire viewport */
-    background-repeat: repeat;
-    background-position: center; /* Optional: Centers the background image */
-    /* Additional background properties can be added as needed */
-}
+  body {
+    background: #fff url("{{ '/images/bacterial-community.png' | relative_url }}") repeat center;
+  }
+
+  #main {
+    background-color: rgba(255, 255, 255, 0.9);
+    padding-block: 1rem;
+  }
 </style>
 
 <!-- Support for MatJax -->

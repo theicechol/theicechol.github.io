@@ -9,8 +9,6 @@ redirect_from:
 
 {% include base_path %}
 
-You can also find my PDF CV [here](/files/Cholpisit_Kiattisewee_CV.pdf).
-
 Education
 ======
 * **Ph.D., Molecular Engineering and Sciences (Data Science Option)** — University of Washington, Seattle, WA, USA, 2018–2023; Distinguished Dissertation Award
