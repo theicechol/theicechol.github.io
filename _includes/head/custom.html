@@ -31,8 +31,20 @@
   }
 
   #main {
-    background-color: rgba(255, 255, 255, 0.9);
+    position: relative;
+    isolation: isolate;
     padding-block: 1rem;
+  }
+
+  #main::before {
+    content: "";
+    position: absolute;
+    inset: -12px 0;
+    display: block;
+    z-index: -1;
+    pointer-events: none;
+    background: rgba(255, 255, 255, 0.65);
+    filter: blur(14px);
   }
 </style>
 
