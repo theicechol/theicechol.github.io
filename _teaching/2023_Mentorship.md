@@ -8,7 +8,8 @@ date: 2023-07-18
 location: "Seattle, Washington"
 ---
 
-Ice mentored students to perform Basic Molecular Biology and Microbiology to design and develop CRISPR tool for bacterial engineering
+Ice mentored students to perform Basic Molecular Biology and Microbiology to design and develop CRISPR tool for bacterial engineering.
+<br/><img src="/images/UW-Mentoring.jpg" alt="Strawberry DNA activity at the University of Washington" loading="lazy">
 Throughout his Ph.D., Ice have mentored 
 2 undergraduate students, 
 1 Master’s student, 

@@ -5,6 +5,8 @@ date: '2025-01-01'
 permalink: /teaching/2025_HTGAA-Lead-TA
 excerpt: Returning to HTGAA as a lead teaching assistant, supporting practical learning
   through bootcamp sessions and recitations.
+thumbnail: htgaa-recitations-2025.png
+thumbnail_alt: "Opening slide from the HTGAA 2025 recitations"
 author_profile: true
 tags:
 - HTGAA

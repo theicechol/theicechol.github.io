@@ -5,6 +5,8 @@ date: '2026-01-01'
 permalink: /blog/2026/thai-synbio-challenge-2026-plasmid-battle-royale/
 excerpt: The Arena turns plasmid design into a competition combining biological engineering
   and strategy.
+thumbnail: thai-synbio-arena.png
+thumbnail_alt: "Plasmid Design Battle Royale arena illustration"
 author_profile: true
 tags:
 - synthetic biology

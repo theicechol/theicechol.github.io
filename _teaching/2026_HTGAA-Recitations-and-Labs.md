@@ -5,6 +5,8 @@ date: '2026-01-01'
 permalink: /teaching/2026_HTGAA-Recitations-and-Labs
 excerpt: Continuing as an HTGAA teaching assistant, leading recitations and laboratory
   learning across DNA design, cell-free systems, and bioproduction.
+thumbnail: htgaa-2026.png
+thumbnail_alt: "How To Grow (Almost) Anything 2026 course banner"
 author_profile: true
 tags:
 - HTGAA

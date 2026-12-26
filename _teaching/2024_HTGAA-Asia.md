@@ -5,6 +5,8 @@ date: '2024-04-15'
 permalink: /teaching/2024_HTGAA-Asia
 excerpt: My first year in How To Grow (Almost) Anything, with course notes and a Practical
   CRISPR Design talk for the Asia session.
+thumbnail: htgaa-asia-2024.png
+thumbnail_alt: "Opening slide for the HTGAA Asia session"
 author_profile: true
 tags:
 - HTGAA

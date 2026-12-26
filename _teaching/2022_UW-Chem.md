@@ -8,4 +8,5 @@ date: 2022-09-27
 location: "Seattle, Washington"
 ---
 
-Ice taught quiz sections for the third Organic Chemistry class for ~200 undergraduate students
+Ice taught quiz sections for the third Organic Chemistry class for ~200 undergraduate students.
+<br/><img src="/images/Chem_239.jpg" alt="CHEM 239 whiteboard with amino acid and peptide structures" loading="lazy">
