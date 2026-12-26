@@ -4,6 +4,8 @@ title: HOM Screw SynBioChem Lecture
 date: '2024-07-18'
 permalink: /teaching/2026_HOM-Screw-SynBioChem-Lecture
 excerpt: Lectures connecting synthetic biology and chemistry.
+thumbnail: hom-screw-synbiochem.jpg
+thumbnail_alt: "HOM Screw SynBioChem lecture video preview"
 author_profile: true
 tags:
 - synthetic biology

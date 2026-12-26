@@ -5,6 +5,8 @@ date: '2025-11-11'
 permalink: /blog/2026/thai-synbio-challenge-2025-chromoproteins/
 excerpt: Designing colorful proteins and connecting synthetic-biology ideas with experimental
   testing in Thailand’s 2025 challenge.
+thumbnail: thai-synbio-finals.jpg
+thumbnail_alt: "Thai SynBio Challenge 2025 finals"
 author_profile: true
 tags:
 - synthetic biology

@@ -52,7 +52,11 @@
     <p class="archive__item-excerpt" itemprop="description"><p>{{ post.excerpt | markdownify | remove: '<p>' | remove: '</p>' }}<strong><a href="{{ base_path }}{{ post.url }}" rel="permalink"> Read more</a></strong></p></p>
     {% endif %}
     
-    {% if include.show_first_media %}
+    {% if post.thumbnail %}
+      <div class="archive__item-media">
+        <a href="{{ base_path }}{{ post.url }}"><img src="{{ base_path }}/images/{{ post.thumbnail }}" alt="{{ post.thumbnail_alt | escape }}" loading="lazy" style="max-width: 100%; height: auto;"></a>
+      </div>
+    {% elsif include.show_first_media %}
       {% include blog-first-media.html %}
     {% endif %}
 
